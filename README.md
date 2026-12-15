@@ -21,7 +21,7 @@
 **更新**
 
 <!-- recent_updates starts -->
-• [password-generator](https://github.com/d0ublecl1ck/password-generator) — 2026-11-29<br>• [docs-first](https://github.com/d0ublecl1ck/docs-first) — 2026-11-19<br>• [beautiful-mermaid-renderer](https://github.com/d0ublecl1ck/beautiful-mermaid-renderer) — 2026-11-13<br>• [dsh-letterbox](https://github.com/d0ublecl1ck/dsh-letterbox) — 2026-11-02<br>• [dsh-flow](https://github.com/d0ublecl1ck/dsh-flow) — 2026-10-26<br>• [dsh-session-radar](https://github.com/d0ublecl1ck/dsh-session-radar) — 2026-10-24
+• [three-phase-workflow](https://github.com/d0ublecl1ck/three-phase-workflow) — 2026-12-15<br>• [password-generator](https://github.com/d0ublecl1ck/password-generator) — 2026-11-29<br>• [docs-first](https://github.com/d0ublecl1ck/docs-first) — 2026-11-19<br>• [beautiful-mermaid-renderer](https://github.com/d0ublecl1ck/beautiful-mermaid-renderer) — 2026-11-13<br>• [dsh-letterbox](https://github.com/d0ublecl1ck/dsh-letterbox) — 2026-11-02<br>• [dsh-flow](https://github.com/d0ublecl1ck/dsh-flow) — 2026-10-26
 <!-- recent_updates ends -->
 </td>
 </tr>
