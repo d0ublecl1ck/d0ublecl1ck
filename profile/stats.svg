@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">d0ublecl1ck &#30340; GitHub &#32479;&#35745;&#25968;&#25454;, Rank: B</title>
-        <desc id="descId">获标星数: 17, 累计提交总数  : 2657, 发起的 PR 总数: 688, 提出的 issue 总数: 2, 贡献的项目数（去年）: 7</desc>
+        <desc id="descId">获标星数: 17, 累计提交总数  : 2666, 发起的 PR 总数: 688, 提出的 issue 总数: 2, 贡献的项目数（去年）: 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 126.03393527429397;
+        stroke-dashoffset: 125.99263376233316;
       }
     }
   
